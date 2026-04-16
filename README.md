@@ -1,16 +1,23 @@
-## Hi there 👋
+# DIBIA·TECH — Scalable Software Engineering
 
-<!--
-**ukadiketochukwu/ukadiketochukwu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Tochukwu, founder of DIBIA·TECH — an engineering firm that builds
+reliable, production-hardened software for startups, SaaS founders, and SMEs.
 
-Here are some ideas to get you started:
+## What I Build
+- 🏗️ Custom Web & Mobile Applications
+- ⚙️ Backend Systems & API Engineering
+- 🤖 AI & Business Automation Solutions
+- ☁️ Cloud Deployment & Operational Reliability
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack
+C · C++ · Python · C# · React · Production Databases · System Architecture
+
+## Selected Work
+| Project | What We Built | Scale |
+|---|---|---|
+| Nexure Global | Multi-tenant SaaS billing and invoice application | 500+ users |
+| SwiftRoute | Real-time logistics API | 1000+ vehicles |
+| DataFlow Systems | AI-driven automation pipeline | 85% manual work reduced |
+
+## Work With Us
+🌐 [dibia.tech](https://www.dibia.tech) · 📅 [Book a Call](https://www.dibia.tech)
