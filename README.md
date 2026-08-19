@@ -1,6 +1,6 @@
 # DIBIA·TECH — Scalable Software Engineering
 
-I'm Tochukwu, founder of DIBIA·TECH — an engineering firm that builds
+I'm Tochukwu, founder of DIGITAL DIBIA — an engineering firm that builds
 reliable, production-hardened software for startups, SaaS founders, and SMEs.
 
 ## What I Build
@@ -15,9 +15,8 @@ C · C++ · Python · C# · React · Production Databases · System Architecture
 ## Selected Work
 | Project | What We Built | Scale |
 |---|---|---|
-| Nexure Global | Multi-tenant SaaS billing and invoice application | 500+ users |
-| SwiftRoute | Real-time logistics API | 1000+ vehicles |
-| DataFlow Systems | AI-driven automation pipeline | 85% manual work reduced |
+| Dibia Library | Digital Library with AI capababilities | 150+ users |
+| Dibia Sound | Analyze sound and Lyrics for social media content | 20+ individual artist |
 
 ## Work With Us
-🌐 [dibia.tech](https://www.dibia.tech) · 📅 [Book a Call](https://www.dibia.tech)
+🌐 [DIBIA TECH](https://www.digitaldibia.com) · 📅 [Book a Call](https://www.digitaldibia.com)
